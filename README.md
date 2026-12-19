@@ -3,11 +3,6 @@
 > 以 Custom JavaScript 為 [Caido](https://caido.io) 加上繁體中文介面的社群腳本。
 > A community userscript that adds a Traditional Chinese (zh-TW) UI to [Caido](https://caido.io) via its Custom JavaScript setting.
 
-> ⚠️ **非官方專案 (Unofficial).** 本專案與 Caido 官方無任何關係，也未取得其背書。Caido 本身並未提供繁體中文介面，此腳本是社群自製的介面覆蓋層。
-> This is an **unofficial** project, not affiliated with or endorsed by Caido.
-
----
-
 ## 這是什麼
 
 Caido 目前只內建英文介面（框架用的是 vue-i18n，但僅註冊了 `en`）。這份腳本貼進 Caido 的 **Custom JavaScript** 後，會把介面上的英文文字即時換成繁體中文。
